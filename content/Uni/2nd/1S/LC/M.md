@@ -28,7 +28,12 @@ title: Material Lógica CC
 > [[slides_LogicaCC_Calculo_Predicados(1).pdf]]
 > ![[slides_LogicaCC_Calculo_Predicados(1).pdf]]
 
-Resumo comming soon...
+## Resumo 
+
+> [!tldr]- Clique aqui para ver **meu resumo**
+> [[R2_LC.pdf]]
+> ![[R2_LC.pdf]]
+
 
 # Ficha 
 
