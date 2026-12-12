@@ -117,6 +117,7 @@ Define como os dispositivos se comunicam, como e quando que as tramas são trami
 Relembrando como essa ligação se estabelece na [[resumo1#^26b4cb | camada 1]]. 
 Por usarem canal dedicado (não partilhado), a ligação r
 
+
 ----------------------------------------------------------
 # Fontes
 
