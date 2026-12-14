@@ -15,7 +15,7 @@ title: Álgebra
 
 # Guiões
 1. [[Guia_Algebra_Parte1_Blocos_0_e_3.pdf]]
-2. 
+2. [[Guia_Algebra_Parte2_Blocos_2_e_1.pdf]]
 
 # Testes 
 
