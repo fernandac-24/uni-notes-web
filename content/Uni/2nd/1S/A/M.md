@@ -16,6 +16,9 @@ title: Álgebra
 # Guiões
 1. [[Guia_Algebra_Parte1_Blocos_0_e_3.pdf]]
 2. [[Guia_Algebra_Parte2_Blocos_2_e_1.pdf]]
+3. [[Guia_Estudo_Algebra_Blocos_4_5.pdf]]
+4. [[Guia_Estudo_Algebra_Bloco_6.pdf]]
+5. [[Bloco7_Zi_basico.pdf]]
 
 # Testes 
 
