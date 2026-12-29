@@ -27,3 +27,4 @@ title: Material Análise Numérica
 
 
 
+https://www.cse.iitm.ac.in/~vplab/downloads/opt/Applied%20Numerical%20Analysis.pdf

@@ -18,3 +18,17 @@ Disponível gratuitamente nesse [link](https://natureofcode.com/).
 > *Chapter 11: Neuroevolution
 
 Peguei nesse vídeo do YouTube : [I Tried to Build an AI From Scratch](https://youtu.be/IoM5zUI8oFc?si=0kPEw0U8Ebv12qLU). 
+
+
+## Como compactar pdfs no terminal
+Usando o Ghostscript
+
+```bash
+ gs -sDEVICE=pdfwrite -dCompatibilityLevel=1.4 \
+  -dDownsampleColorImages=true -dColorImageResolution=96 \
+  -dDownsampleGrayImages=true -dGrayImageResolution=96 \
+  -dDownsampleMonoImages=true -dMonoImageResolution=150 \
+  -dNOPAUSE -dQUIET -dBATCH \
+  -sOutputFile=saida_2mb.pdf original.pdf
+```
+

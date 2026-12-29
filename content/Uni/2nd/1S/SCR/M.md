@@ -23,3 +23,4 @@ Aqui pode encontrar [[Uni/2nd/1S/SRC/FANET/home| minhas pesquisas]] para a organ
 # Library
 
 ## **5.ª edição do livro _[Computer Networks](https://www.google.com/search?kgmid=%2Fm%2F04t1xcd&q=computer+networks)_** (_Redes de Computadores_), escrito por **Andrew S. Tanenbaum** e **David J. Wetherall**. 
+
