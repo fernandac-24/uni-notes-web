@@ -13,7 +13,7 @@ configuration:
     - templates
     - .obsidian
     - NECC
-    - Hobbie
+    - Hobbie/fotos
   theme:
     fontOrigin: googleFonts
     cdnCaching: true
