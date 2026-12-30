@@ -22,9 +22,12 @@ title: Material Análise Numérica
 
 ## Ficha 
 
-> [!tldr]- Clik here to view **ficha**
+> [!tldr]- Click here to view **ficha**
 > ![[ExerciciosErrosEstabilidade.pdf]]
 
 
 
 https://www.cse.iitm.ac.in/~vplab/downloads/opt/Applied%20Numerical%20Analysis.pdf
+
+## Resumo
+[[R_AN.pdf]]
